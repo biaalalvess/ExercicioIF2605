@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="atividade01/atividade01.csproj" />
+  <Project Path="atividade02/atividade02.csproj" />
+  <Project Path="atividade03/atividade03.csproj" />
+  <Project Path="atividade04/atividade04.csproj" Id="1f1d6639-a6cd-4627-bfcc-7082836cedbb" />
+  <Project Path="atividade05/atividade05.csproj" Id="61ad11c2-0bb5-46ad-b822-ca29bd7470a1" />
+  <Project Path="atividade06/atividade06.csproj" Id="26a1fa32-e9fd-4992-acc5-e7cbd4b04715" />
+  <Project Path="atividade07/atividade07.csproj" Id="0c2fd867-3ca4-441b-9267-ec40d6c1793c" />
+  <Project Path="atividade08/atividade08.csproj" Id="453370ca-54f7-4cc1-a860-6387b50fda94" />
+  <Project Path="atividade09/atividade09.csproj" Id="d250dd4b-698a-4edb-be97-b0ed828a6164" />
+  <Project Path="atividade10/atividade10.csproj" Id="4eccdca3-750f-4ce0-94e6-c60e6ce22278" />
+</Solution>
